@@ -1,4 +1,4 @@
-在启用一个 layer, 您最好先到该 layer 的所在目录查看 README, 简要了解其主要功能，快捷键设定等。
+在启用一个 layer 之前, 您最好先到该 layer 的所在目录查看 README, 简要了解其主要功能，快捷键设定等。
 
 首次启用 layer 时，记得执行 `:PlugInstall` 来安装相关插件使其生效。
 
@@ -7,7 +7,18 @@
 ycmd layer 实际为 YouCompleteMe, 会需要 cmake, clang 等。自动安装或许会遇到网络等问题，这时便需要自行安装：
 
 1. 进入 `~/.vim/plugged/YouCompleteMe` 目录.
-2. 执行 `./install.py --clang-completer` 进行安装。 
+2. 执行 `./install.py --clang-completer` 进行安装.
+3. 耐心等待.
+
+### auto-completion
+
+如果 ycmd 还未安装好，可以选择 auto-completion layer 进行自动补全, 它使用的是 neocomplete 插件。虽然没有 ycmd 强大，但是也很使用。
+
+如果 ycmd 已经启用，auto-completion 就不必开启了，因为 ycmd 比 auto-completion 更加强大。
+
+### syntax-checking
+
+语法检查使用的是 ale 或 syntastic, vim8 则启用 ale, 否则使用 syntastic. 启用语法检查时记得需要安装相关的 linter.
 
 ### emoji
 
