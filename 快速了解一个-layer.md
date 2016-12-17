@@ -28,3 +28,7 @@ ycmd layer 实际为 [YouCompleteMe](https://github.com/Valloric/YouCompleteMe),
 emoji 的补全只在 markdown 中有效，因为 vim 只能有一个补全函数。启用 emoji 补全后，ycmd 等补全便会失效。
 
 emoji 的补全使用 <kbd>Ctrl x</kbd> <kbd>Ctrl u</kbd> 进行触发。
+
+### fzf
+
+默认情况下，fzf 并不包括对于隐藏文件的搜索, 需要自定义 `$FZF_DEFAULT_COMMAND` 或 `$FZF_CTRL_T_COMMAND`，参见[这里](https://github.com/junegunn/fzf/issues/634).
