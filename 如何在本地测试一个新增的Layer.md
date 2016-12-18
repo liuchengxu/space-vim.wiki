@@ -12,7 +12,7 @@
 
 3. 安装所需插件
 
-* `SPC f R`, 或者 `:so $MYVIMRC`, 或者直接退出再打开 vim, 重新加载 .vimrc。
-* 执行 `:PlugInstall` 安装插件。 
+   * `SPC f R`, 或者 `:so $MYVIMRC`, 或者直接退出再打开 vim, 重新加载 .vimrc。
+   * 执行 `:PlugInstall` 安装插件。 
 
 4. 打开相应的文件, 测试该 layer 的配置是否生效，比如缩进, tab 大小, 快捷键设置等。
