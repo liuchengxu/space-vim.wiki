@@ -4,11 +4,11 @@
 
 2. 在 `.spacevim` 中启用 layer:
 
-```
-function! UserInit()
+   ```vim
+   function! UserInit()
       Layer 'elixir'
-endfunction
-```
+   endfunction
+   ```
 
 3. 安装所需插件
 
