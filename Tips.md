@@ -5,3 +5,5 @@
     If you encounter the error below, refer to [tic doesn't read from STDIN and segfaults when adding terminfo to support italics in tmux](http://apple.stackexchange.com/questions/249307/tic-doesnt-read-from-stdin-and-segfaults-when-adding-terminfo-to-support-italic/249385)
 
     >tic: Can't open -
+
+- [background color in vim colorscheme doesn't work properly in tmux](http://stackoverflow.com/questions/6427650/vim-in-tmux-background-color-changes-when-paging/15095377#15095377)
