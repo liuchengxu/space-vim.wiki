@@ -1,3 +1,5 @@
+![bootstrap](https://github.com/liuchengxu/space-vim/blob/master/docs/img/bootstrap.png?raw=true)
+
 For a common space-vim user should pay attention to the following points:
 
 - `Layers()`
