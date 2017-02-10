@@ -8,6 +8,9 @@ YouCompleteMe is such a huge vim plugin that sometimes you have to compile it ma
 - Run `./install.py --clang-completer`.
 - Wait with patience.
 
+#### fzf
+If you want to let fzf search hidden files, please see [here](https://github.com/junegunn/fzf/issues/634).
+
 
 ### macOS
 
