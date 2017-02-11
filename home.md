@@ -2,4 +2,4 @@
 ======================
 
 - [tips](https://github.com/liuchengxu/space-vim/wiki/tips)
-- [tootstrap](https://github.com/liuchengxu/space-vim/wiki/bootstrap)
+- [bootstrap](https://github.com/liuchengxu/space-vim/wiki/bootstrap)
