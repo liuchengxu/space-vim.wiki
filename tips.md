@@ -25,3 +25,12 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 ### Linux
 
 - [Building Vim from source](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)
+
+### Windows
+
+- [How to get gvim to start maximised in Windows?](http://vi.stackexchange.com/questions/1937/how-do-i-get-gvim-to-start-maximised-in-windows)
+
+  ```vim
+  " Put this line into UserConfig()
+  autocmd GUIEnter * simalt ~x
+  ```
