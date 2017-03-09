@@ -1,4 +1,4 @@
-<img width="400px" src="https://github.com/liuchengxu/space-vim/blob/master/docs/img/bootstrap.png?raw=true">
+<img width="400px" src="https://github.com/liuchengxu/space-vim/blob/gh-pages/docs/img/bootstrap.png?raw=true">
 
 A common space-vim user should pay attention to the following points:
 
