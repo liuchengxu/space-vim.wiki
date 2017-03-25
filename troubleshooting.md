@@ -5,3 +5,7 @@
 - YouCompleteMe goes well in terminal vim but breaks in MacVim.
 
   `:echo $PATH` in MacVim, see if it's different from which in terminal vim. If not, and you're using zsh, see [$PATH in MacVim differs in terminal vim](https://github.com/b4winckler/macvim/wiki/Troubleshooting#for-zsh-users).
+
+### Windows
+
+- [strage gvim inner borders in fullscreen mode](http://stackoverflow.com/questions/9265984/strange-gvim-inner-borders)
