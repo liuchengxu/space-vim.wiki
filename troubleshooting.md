@@ -8,4 +8,4 @@
 
 ### Windows
 
-- [strage gvim inner borders in fullscreen mode](http://stackoverflow.com/questions/9265984/strange-gvim-inner-borders)
+- [strange gvim inner borders in fullscreen mode](http://stackoverflow.com/questions/9265984/strange-gvim-inner-borders)
