@@ -33,6 +33,7 @@ function! Layers()
     " Enable your Layers
     Layer 'python'
     Layer 'programming'
+endfunction
 ```
 
 If you want to add a new Layer, choose a topic (or new a topic) *+foo* and create a directory with the above three Layer components in *layers/+foo* directory. Then run `:LayerUpdate`, space-vim will update the layers' information.
