@@ -21,4 +21,18 @@ Add some layer-specific settings.
 
 - `README.md`
 
-If you want to add a new Layer, choose a topic (or new a topic) *+foo* and create a directory with the above three Layer components in *layers/+foo* directory. Then the Layer will be detected automatically when startup.
+If you want to enable a certain Layer, use `Layer` command in `Layers()` in .spacevim:
+
+```vim
+function! Layers()
+    " Default Layers
+    Layer 'fzf'
+    Layer 'unite'
+    Layer 'better-defaults'
+
+    " Enable your Layers
+    Layer 'python'
+    Layer 'programming'
+```
+
+If you want to add a new Layer, choose a topic (or new a topic) *+foo* and create a directory with the above three Layer components in *layers/+foo* directory. Then run `:LayerUpdate`, space-vim will update the layers' information.
