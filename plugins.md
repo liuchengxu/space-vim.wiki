@@ -28,6 +28,7 @@ topic           | layer           | plugin
 +version-control| git             | <ul><li>[vim-fugitive](https://github.com/tpope/vim-fugitive)</li><li>[gv.vim](https://github.com/junegunn/gv.vim)</li><li>[vim-gitgutter](https://github.com/airblade/vim-gitgutter)</li></ul>
 +version-control| github          | <ul><li>[vim-github-dashboard](https://github.com/junegunn/vim-github-dashboard)</li><li>[gist-vim](https://github.com/mattn/gist-vim)</li></ul>
 +vim            | better-defaults | <ul></ul>
++vim            | better-motion   | <ul><li>[vim-sneak](https://github.com/justinmk/vim-sneak)</li><li>[vim-easymotion](https://github.com/easymotion/vim-easymotion)</li><li>[incsearch-easymotion.vim](https://github.com/haya14busa/incsearch-easymotion.vim)</li></ul>
 +vim            | chinese         | <ul></ul>
 +vim            | programming     | <ul></ul>
 +vim            | text-align      | <ul><li>[tabular](https://github.com/godlygeek/tabular)</li><li>[vim-easy-align](https://github.com/junegunn/vim-easy-align)</li></ul>
