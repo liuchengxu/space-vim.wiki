@@ -3,6 +3,7 @@ topic           | layer           | plugin
 +checkers       | syntax-checking | <ul><li>[ale](https://github.com/w0rp/ale)</li><li>[syntastic](vim-syntastic/syntastic)</li></ul>
 +completion     | auto-completion |<ul><li>[deoplete.nvim](https://github.com/Shougo/deoplete.nvim)</li><li>[neocomplete.vim](https://github.com/Shougo/neocomplete.vim)</li></ul>
 +completion     | unite           | <ul><li>[unite.vim](https://github.com/Shougo/unite.vim)</li></ul>
++distribution   | better-defaults | <ul><li>[vim-rsi](https://github.com/tpope/vim-rsi)</li><li>[vim-startify](https://github.com/mhinz/vim-startify)</li><li>[vim-surround](https://github.com/tpope/vim-surround)</li><li>[vim-cursorword](https://github.com/itchyny/vim-cursorword)</li><li>[vim-multiple-cursors](https://github.com/terryma/vim-multiple-cursors)</li><li>[vim-better-whitespace](https://github.com/ntpeters/vim-better-whitespace)</li></ul>
 +distributions  | spacevim        | <ul><li>[vim-better-default](https://github.com/liuchengxu/vim-better-default)</li><li>[space-vim-dark](https://github.com/liuchengxu/space-vim-dark)</li><li>[eleline.vim](https://github.com/liuchengxu/eleline.vim)</li></ul>
 +fun            | emoji           | <ul><li>[vim-emoji](https://github.com/junegunn/vim-emoji)</li></ul>
 +fun            | goyo            | <ul><li>[goyo.vim](https://github.com/junegunn/goyo.vim)</li></ul>
@@ -27,7 +28,6 @@ topic           | layer           | plugin
 +tools          | ycmd            | <ul><li>[YCM-Generator](https://github.com/rdnetto/YCM-Generator)</li><li>[YouCompleteMe](https://github.com/Valloric/YouCompleteMe)</li></ul>
 +version-control| git             | <ul><li>[vim-fugitive](https://github.com/tpope/vim-fugitive)</li><li>[gv.vim](https://github.com/junegunn/gv.vim)</li><li>[vim-gitgutter](https://github.com/airblade/vim-gitgutter)</li></ul>
 +version-control| github          | <ul><li>[vim-github-dashboard](https://github.com/junegunn/vim-github-dashboard)</li><li>[gist-vim](https://github.com/mattn/gist-vim)</li></ul>
-+vim            | better-defaults | <ul></ul>
 +vim            | better-motion   | <ul><li>[vim-sneak](https://github.com/justinmk/vim-sneak)</li><li>[vim-easymotion](https://github.com/easymotion/vim-easymotion)</li><li>[incsearch-easymotion.vim](https://github.com/haya14busa/incsearch-easymotion.vim)</li></ul>
 +vim            | chinese         | <ul></ul>
 +vim            | programming     | <ul></ul>
