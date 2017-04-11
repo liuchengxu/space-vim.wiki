@@ -30,5 +30,6 @@ topic           | layer           | plugin
 +version-control| github          | <ul><li>[vim-github-dashboard](https://github.com/junegunn/vim-github-dashboard)</li><li>[gist-vim](https://github.com/mattn/gist-vim)</li></ul>
 +vim            | better-motion   | <ul><li>[vim-sneak](https://github.com/justinmk/vim-sneak)</li><li>[vim-easymotion](https://github.com/easymotion/vim-easymotion)</li><li>[incsearch-easymotion.vim](https://github.com/haya14busa/incsearch-easymotion.vim)</li></ul>
 +vim            | chinese         | <ul></ul>
++vim            | code-snippets   | <ul><li>[ultisnips](https://github.com/SirVer/ultisnips)</li><li>[vim-snippets](honza/https://github.com/vim-snippets)</li></ul>
 +vim            | programming     | <ul></ul>
 +vim            | text-align      | <ul><li>[tabular](https://github.com/godlygeek/tabular)</li><li>[vim-easy-align](https://github.com/junegunn/vim-easy-align)</li></ul>
