@@ -17,4 +17,5 @@
 - [strange gvim inner borders in fullscreen mode](http://stackoverflow.com/questions/9265984/strange-gvim-inner-borders)
 
 ### Linux
-- [get 256 colors to work in tmux])(https://unix.stackexchange.com/questions/1045/getting-256-colors-to-work-in-tmux)
+
+- [get 256 colors to work in tmux](https://unix.stackexchange.com/questions/1045/getting-256-colors-to-work-in-tmux)
