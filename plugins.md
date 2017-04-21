@@ -3,7 +3,7 @@ topic           | layer           | plugin
 +checkers       | syntax-checking | <ul><li>[ale](https://github.com/w0rp/ale)</li><li>[syntastic](vim-syntastic/syntastic)</li></ul>
 +completion     | auto-completion |<ul><li>[deoplete.nvim](https://github.com/Shougo/deoplete.nvim)</li><li>[neocomplete.vim](https://github.com/Shougo/neocomplete.vim)</li></ul>
 +completion     | unite           | <ul><li>[unite.vim](https://github.com/Shougo/unite.vim)</li></ul>
-+distribution   | better-defaults | <ul><li>[vim-rsi](https://github.com/tpope/vim-rsi)</li><li>[vim-startify](https://github.com/mhinz/vim-startify)</li><li>[vim-surround](https://github.com/tpope/vim-surround)</li><li>[vim-cursorword](https://github.com/itchyny/vim-cursorword)</li><li>[vim-multiple-cursors](https://github.com/terryma/vim-multiple-cursors)</li><li>[vim-better-whitespace](https://github.com/ntpeters/vim-better-whitespace)</li></ul>
++distribution   | better-defaults | <ul><li>[vim-rsi](https://github.com/tpope/vim-rsi)</li><li>[vim-startify](https://github.com/mhinz/vim-startify)</li><li>[vim-cursorword](https://github.com/itchyny/vim-cursorword)</li><li>[vim-better-whitespace](https://github.com/ntpeters/vim-better-whitespace)</li></ul>
 +distributions  | spacevim        | <ul><li>[vim-better-default](https://github.com/liuchengxu/vim-better-default)</li><li>[space-vim-dark](https://github.com/liuchengxu/space-vim-dark)</li><li>[eleline.vim](https://github.com/liuchengxu/eleline.vim)</li></ul>
 +fun            | emoji           | <ul><li>[vim-emoji](https://github.com/junegunn/vim-emoji)</li></ul>
 +fun            | goyo            | <ul><li>[goyo.vim](https://github.com/junegunn/goyo.vim)</li></ul>
@@ -21,6 +21,7 @@ topic           | layer           | plugin
 +lang           | python          | <ul><li>[SimpylFold](https://github.com/tmhedberg/SimpylFold)</li><li>[python-mode](https://github.com/python-mode/python-mode)</li></ul>
 +lang           | typescript      | <ul><li>[tsuquyomi](https://github.com/Quramy/tsuquyomi)</li></ul>
 +lang           | vue             | <ul><li>[vim-vue](https://github.com/posva/vim-vue)</li></ul>
++programming    | editing         | <ul><li>[vim-surround](https://github.com/tpope/vim-surround)</li><li>[vim-multiple-cursors](https://github.com/terryma/vim-multiple-cursors)</li><li>[auto-pairs](https://github.com/jiangmiao/auto-pairs)</li><li>[vim-swoop](https://github.com/pelodelfuego/vim-swoop)</li><li>[nerdcommenter](https://github.com/scrooloose/nerdcommenter)</li></ul>
 +themes         | airline         | <ul><li>[vim-airline](https://github.com/vim-airline/vim-airline)</li><li>[vim-airline-themes](https://github.com/vim-airline/vim-airline-themes)</li></ul>
 +themes         | lightline       | <ul><li>[lightline.vim](https://github.com/itchyny/lightline.vim)</li></ul>
 +tools          | fzf             | <ul><li>[fzf](https://github.com/junegunn/fzf)</li><li>[fzf.vim](https://github.com/junegunn/fzf.vim)</li></ul>
