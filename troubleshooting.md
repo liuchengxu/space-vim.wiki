@@ -2,6 +2,10 @@
 
 - [background color in vim colorscheme doesn't work properly in tmux](http://stackoverflow.com/questions/6427650/vim-in-tmux-background-color-changes-when-paging/15095377#15095377)
 
+- [gui background color is abnormal in tmux when using iTerm2]
+
+  Try to reset the default settings of iTerm2.
+
 - YouCompleteMe goes well in terminal vim but breaks in MacVim.
 
   `:echo $PATH` in MacVim, see if it's different from which in terminal vim. If not, and you're using zsh, see [$PATH in MacVim differs in terminal vim](https://github.com/b4winckler/macvim/wiki/Troubleshooting#for-zsh-users).
