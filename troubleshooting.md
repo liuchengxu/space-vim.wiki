@@ -4,7 +4,7 @@
 
 - [gui background color is abnormal in tmux when using iTerm2]
 
-  Try to reset the default settings of iTerm2.
+  Try to reset the default settings of iTerm2; `Minimum contrast`
 
 - YouCompleteMe goes well in terminal vim but breaks in MacVim.
 
