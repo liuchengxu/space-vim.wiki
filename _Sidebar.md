@@ -1,8 +1,8 @@
 [[home]]
 
-[[tips]]
-
 [[faq]]
+
+[[tips]]
 
 [[layer]]
 
