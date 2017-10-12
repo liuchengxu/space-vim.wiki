@@ -1,3 +1,3 @@
-From space-vim.
+*From space-vim.*
 
-If you find this project useful, you can 🌟 or 🍴 it!
+If you find this project useful, you can star 🌟 or fork 🍴 it!
