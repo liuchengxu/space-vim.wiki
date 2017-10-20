@@ -2,7 +2,7 @@
 
 - [background color in vim colorscheme doesn't work properly in tmux](http://stackoverflow.com/questions/6427650/vim-in-tmux-background-color-changes-when-paging/15095377#15095377)
 
-- [gui background color is abnormal in tmux when using iTerm2]
+- The background color is abnormal in tmux when using iTerm2
 
   Try to reset the default settings of iTerm2; `Minimum contrast`
 
