@@ -6,8 +6,6 @@
 
 [[layer]]
 
-[[plugins]]
-
 [[bootstrap]]
 
 [[troubleshooting]]
