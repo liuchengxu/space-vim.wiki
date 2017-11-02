@@ -16,6 +16,10 @@
     E263: Sorry, this command is disabled, the Python library could not be loaded.
     ```
 
+- [MacVim] black screen on full screen
+  - https://github.com/macvim-dev/macvim/issues/557
+  - https://github.com/macvim-dev/macvim/wiki/FAQ#black-screen-on-full-screen
+
 ### Windows
 
 - [strange gvim inner borders in fullscreen mode](http://stackoverflow.com/questions/9265984/strange-gvim-inner-borders)
