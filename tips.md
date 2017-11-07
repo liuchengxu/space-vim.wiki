@@ -18,6 +18,15 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 
     If you encounter the error below,`tic: Can't open -`, refer to [tic doesn't read from STDIN and segfaults when adding terminfo to support italics in tmux](http://apple.stackexchange.com/questions/249307/tic-doesnt-read-from-stdin-and-segfaults-when-adding-terminfo-to-support-italic/249385)
 
+- guifont
+
+  Source Code Pro Light suits iTerm2 better.
+
+  ```vim
+  set guifont=Source\ Code\ Pro\ Light:h13
+  ```
+
+
 ### Linux
 
 - [Building Vim from source](https://github.com/Valloric/YouCompleteMe/wiki/Building-Vim-from-source)
