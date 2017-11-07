@@ -20,7 +20,7 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 
 - guifont
 
-  Source Code Pro Light suits iTerm2 better.
+  Source Code Pro Light suits MacVim better.
 
   ```vim
   set guifont=Source\ Code\ Pro\ Light:h13
