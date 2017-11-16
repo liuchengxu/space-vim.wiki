@@ -45,3 +45,8 @@ YouCompleteMe is such a huge vim plugin that sometimes you have to compile it ma
 #### fzf
 
 If you want to let fzf search hidden files, please see [here](https://github.com/junegunn/fzf/issues/634).
+
+### General
+
+- [Profiling and Optimizing Vim](https://www.reddit.com/r/vim/comments/7czgrd/profiling_and_optimizing_vim/)
+  - [vim-plug, CursorHold and on-demand loading](https://www.reddit.com/r/vim/comments/7datnj/vimplug_cursorhold_and_ondemand_loading/)
