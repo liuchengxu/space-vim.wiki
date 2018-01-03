@@ -13,3 +13,7 @@ Page            | Usage
 
 - [Use Vim as a Python IDE](http://liuchengxu.org/posts/use-vim-as-a-python-ide/)
 - [Switch from spacemacs to vim painlessly](http://liuchengxu.org/posts/space-vim/)
+
+### Resources
+
+- [vimrctips](https://www.reddit.com/r/vim/wiki/vimrctips)
