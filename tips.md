@@ -50,3 +50,5 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 
 - [Profiling and Optimizing Vim](https://www.reddit.com/r/vim/comments/7czgrd/profiling_and_optimizing_vim/)
   - [vim-plug, CursorHold and on-demand loading](https://www.reddit.com/r/vim/comments/7datnj/vimplug_cursorhold_and_ondemand_loading/)
+
+- [Is there any way to make :noh run after a couple seconds by itself?](https://www.reddit.com/r/vim/comments/7ox2ty/is_there_any_way_to_make_noh_run_after_a_couple/)
