@@ -1,4 +1,4 @@
-### macOS
+## macOS
 
 #### [Tmux] [background color in vim colorscheme doesn't work properly in tmux](http://stackoverflow.com/questions/6427650/vim-in-tmux-background-color-changes-when-paging/15095377#15095377)
 
@@ -22,10 +22,10 @@ E263: Sorry, this command is disabled, the Python library could not be loaded.
   - https://github.com/macvim-dev/macvim/issues/557
   - https://github.com/macvim-dev/macvim/wiki/FAQ#black-screen-on-full-screen
 
-### Windows
+## Windows
 
 #### [GVim] [strange gvim inner borders in fullscreen mode](http://stackoverflow.com/questions/9265984/strange-gvim-inner-borders)
 
-### Linux
+## Linux
 
 #### [Tmux] [get 256 colors to work in tmux](https://unix.stackexchange.com/questions/1045/getting-256-colors-to-work-in-tmux)
