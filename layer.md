@@ -72,7 +72,7 @@ If you want to add a new Layer:
 
 - choose a topic (or new a topic) *+foo* and create a directory with the above three Layer components `new-layer` in *layers/+foo/new-layer* directory.
 
-- Then run `:LayerCache`, space-vim will update/cache the layers' information. In order to avoid scanning the layers directory every time when you open vim, the required information has been cached in `core/autoload/spacevim/info.vim`.
+- **Then run `:LayerCache`, space-vim will update/cache the layers' information.** In order to avoid scanning the layers directory every time when you open vim, the required information has been cached in `core/autoload/spacevim/info.vim`.
 
 - Add `new-layer` to `g:spacevim_layers`
 ```vim
