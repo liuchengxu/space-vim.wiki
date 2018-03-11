@@ -14,6 +14,8 @@ A common space-vim user should pay attention to the following points:
 
   If you want to enable ycmd Layer, don't forget to compile YouCompleteMe to get it work.
 
+  ⚠️ `Layers()` has been deprecated since [0.7.0](https://github.com/liuchengxu/space-vim/blob/master/CHANGELOG.md#070---20180111). Please use `g:spacevim_layers` instead. See *removed* section in the [CHANGELOG.md](https://github.com/liuchengxu/space-vim/blob/master/CHANGELOG.md#070---20180111).
+
 - `UserInit()`
 
   ```vim
