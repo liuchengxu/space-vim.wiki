@@ -11,3 +11,5 @@ For space-vim, it was merely a personal vim configuration for the purpose of con
 If you like space-vim and are willing to polish it, feel free to give any pieces of advice. However, it doesn't mean that I am positive on spending extra time joining some organization focusing on making a spacemacs-related Vim distribution. I don't have enough time to maintain or contribute to another similar Vim distribution.
 
 It is encouraged to fork space-vim to build up your own personalized Vim configuration. It's an open source project, you can turn it into any shape you like.
+
+Last but not the least, [space-vim](https://github.com/liuchengxu/space-vim) and [SpaceVim](https://github.com/SpaceVim/SpaceVim) are two independent projects, they have no connection but the confusing  names.
