@@ -2,12 +2,9 @@
 --
 
 - [[Home]]
-
 - How it works
-
   - [[Layer]]
   - [[Bootstrap]]
-
 - How to use
   - [[Tips]]
   - [[FAQ]]
