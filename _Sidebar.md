@@ -1,16 +1,15 @@
 [[[https://raw.githubusercontent.com/liuchengxu/space-vim/gh-pages/docs/img/space-vim.png|alt=space-vim home]]](Home)
 --
 
-[[home]]
+- [[Home]]
 
-[[faq]]
+- How it works
 
-[[tips]]
+  - [[Layer]]
+  - [[Bootstrap]]
 
-[[layer]]
-
-[[bootstrap]]
-
-[[screenshots]]
-
-[[troubleshooting]]
+- How to use
+  - [[Tips]]
+  - [[FAQ]]
+  - [[Screenshots]]
+  - [[Troubleshooting]]
