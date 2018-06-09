@@ -9,7 +9,7 @@ Space-vim uses the **Layer** concept to organize some useful vim configuration f
             └── packages.vim
 ```
 
-All the layers are populated under *layers/+foo* directory, where *+foo* is called a topic here, e.g., *+lang*.  
+All the layers are populated under *layers/+foo* directory, where *+foo* is called a topic here, e.g., *+lang*.
 
 Each layer, e.g., `python`, has parallel composition.
 
@@ -22,7 +22,7 @@ MP 'tmhedberg/SimpylFold'
 MP 'python-mode/python-mode'
 ```
 
-Add some necessary vim plugins to obtain the layer's functionality. 
+Add some necessary vim plugins to obtain the layer's functionality.
 
 [vim-plug](https://github.com/junegunn/vim-plug) is used as vim plugin manager in space-vim. In each `packages.vim`, command `MP` is used to add a vim plugin, which is same as command [`Plug`](https://github.com/junegunn/vim-plug#example) . As a matter of fact, `MP` is nothing but a wrapper of `Plug` for the added option `exclude` in space-vim.
 
@@ -75,6 +75,7 @@ If you want to add a new Layer:
 - **Then run `:LayerCache`, space-vim will update/cache the layers' information.** In order to avoid scanning the layers directory every time when you open vim, the required information has been cached in `core/autoload/spacevim/info.vim`.
 
 - Add `new-layer` to `g:spacevim_layers`
+
 ```vim
 let g:spacevim_layers = [
       \ 'fzf', 'unite', 'better-defaults',

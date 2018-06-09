@@ -2,25 +2,34 @@
 
 A common space-vim user should pay attention to the following points:
 
-- `Layers()`
-  
+### Variable
+
+- `g:spacevim_layers`
+
   ```vim
-  function! Layers()
-      Layer 'python'
-  endfunction
+  let g:spacevim_layers = [ 'fzf', 'better-defaults' ]
   ```
-  
-  Enable the existing layers in space-vim and exclude the partial plugins in a certian Layer. 
+  Enable the existing layers in space-vim 
+
+### Command
+
+  ```vim
+  if g:spacevim.nvim
+    Layer 'deoplete'
+  endif
+  ```
 
   If you want to enable ycmd Layer, don't forget to compile YouCompleteMe to get it work.
 
   ⚠️ `Layers()` has been deprecated since [0.7.0](https://github.com/liuchengxu/space-vim/blob/master/CHANGELOG.md#070---20180111). Please use `g:spacevim_layers` instead. See *removed* section in the [CHANGELOG.md](https://github.com/liuchengxu/space-vim/blob/master/CHANGELOG.md#070---20180111).
 
+### Function
+
 - `UserInit()`
 
   ```vim
   function! UserInit()
-      Plug 'junegunn/seoul256.vim'
+    Plug 'junegunn/seoul256.vim'
   endfunction
   ```
   Add private plugins.
@@ -29,9 +38,9 @@ A common space-vim user should pay attention to the following points:
 
   ```vim
   function! UserConfig()
-      color seoul256
+    color seoul256
   endfunction
   ```
   Override the default settings in space-vim.
-  
-  
+
+

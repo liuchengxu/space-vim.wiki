@@ -30,3 +30,14 @@
     ```
 
 5. Open GVim, it should install the plugins automaticaly.
+
+### Ycmd
+
+YouCompleteMe is such a huge vim plugin that sometimes you have to compile it manually when the auto-installation fails.
+
+- Enter `~/.vim/plugged/YouCompleteMe`.
+- Run `git submodule update --init --recursive`.
+- Run `./install.py --clang-completer`.
+- Actually the network speed is the main reason of failure. So, wait with patience.
+
+

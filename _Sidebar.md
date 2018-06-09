@@ -2,9 +2,9 @@
 --
 
 - [[Home]]
-- How it works
-  - [[Layer]]
-  - [[Bootstrap]]
+- [How it works](Introduction)
+  - [What is layer](What-is-layer)
+  - [Loading process](Loading-process)
 - How to use
   - [[Tips]]
   - [[FAQ]]

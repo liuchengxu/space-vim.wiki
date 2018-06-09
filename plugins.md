@@ -1,1 +1,0 @@
-See [LAYERS.md](https://github.com/liuchengxu/space-vim/blob/master/layers/LAYERS.md).

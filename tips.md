@@ -3,7 +3,7 @@
 - [Enable italic fonts in iTerm2, tmux and vim](https://alexpearce.me/2014/05/italics-in-iterm2-vim-tmux/#tmux-21-and-above)
 
     If you run into the error:
-    
+
     ```
     tic: Can't open -
     ```
@@ -33,14 +33,6 @@
   ```
 
 ### Layers
-
-#### ycmd
-
-YouCompleteMe is such a huge vim plugin that sometimes you have to compile it manually when the auto-installation fails.
-- Enter `~/.vim/plugged/YouCompleteMe`category.
-- Run `git submodule update --init --recursive`.
-- Run `./install.py --clang-completer`.
-- Wait with patience.
 
 #### fzf
 
