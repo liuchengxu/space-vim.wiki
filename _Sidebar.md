@@ -2,7 +2,7 @@
 --
 
 - [[Home]]
-- [How it works](Introduction)
+- [Introduction](Introduction)
   - [What is layer](What-is-layer)
   - [Loading process](Loading-process)
 - How to use

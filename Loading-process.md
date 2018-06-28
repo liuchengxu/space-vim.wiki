@@ -9,7 +9,7 @@ A common space-vim user should pay attention to the following points:
   ```vim
   let g:spacevim_layers = [ 'fzf', 'better-defaults' ]
   ```
-  Enable the existing layers in space-vim 
+  Enable the existing layers in space-vim.
 
 ### Command
 
@@ -42,5 +42,3 @@ A common space-vim user should pay attention to the following points:
   endfunction
   ```
   Override the default settings in space-vim.
-
-
