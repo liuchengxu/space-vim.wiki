@@ -1,17 +1,56 @@
 #### [space-vim-dark](https://github.com/liuchengxu/space-vim-dark)
 
-![iterm2](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/iterm2.png)
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/iterm2.png" target="_blank">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/iterm2.png">
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim1.png" target="_blank">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim1.png">
+        </a>
+      </td>
+    </tr><tr></tr>
+  </tbody>
+</table>
 
-![macvim1](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim1.png)
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim2.png" target="_blank">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim2.png">
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot1.png" target="_blank">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot1.png">
+        </a>
+      </td>
+    </tr><tr></tr>
+  </tbody>
+</table>
 
-![macvim2](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim2.png)
-
-![screenshot1](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot1.png)
-
-![screenshot2](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot2.png)
-
-![screenshot3](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot3.png)
+<table>
+  <tbody>
+    <tr>
+      <td align="center" valign="middle">
+        <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot2.png" target="_blank">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot2.png">
+        </a>
+      </td>
+      <td align="center" valign="middle">
+        <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot3.png" target="_blank">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/screenshot3.png">
+        </a>
+      </td>
+    </tr><tr></tr>
+  </tbody>
+</table>
 
 #### [onedark.vim](https://github.com/joshdick/onedark.vim)
 
-![onedark](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/onedark.png)
+<p align="center"><img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/onedark.png"></p>
