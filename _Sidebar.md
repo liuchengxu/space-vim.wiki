@@ -5,7 +5,7 @@
 - [Introduction](Introduction)
   - [What is layer](What-is-layer)
   - [Loading process](Loading-process)
-- How to use
+- [How to use](How-to-use)
   - [[Tips]]
   - [[FAQ]]
   - [[Screenshots]]
