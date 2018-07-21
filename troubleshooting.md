@@ -4,7 +4,11 @@
 
 #### [Tmux] The background color is abnormal in tmux when using iTerm2
 
-  - Try to reset the default settings of iTerm2; `Minimum contrast`
+  - Try to reset the default settings of iTerm2; `Minimum contrast`     
+
+#### [Tmux] vim map can't take effect in tmux 
+
+  - Add [escalt.vim](https://raw.githubusercontent.com/lilydjwg/dotvim/master/plugin/escalt.vim) to you config 
 
 #### [MacVim] YouCompleteMe goes well in terminal vim but breaks in MacVim
 
