@@ -8,7 +8,7 @@
 
 #### [Tmux] vim map can't take effect in tmux 
 
-  - Add [escalt.vim](https://raw.githubusercontent.com/lilydjwg/dotvim/master/plugin/escalt.vim) to you config 
+  - Add [escalt.vim](https://raw.githubusercontent.com/lilydjwg/dotvim/master/plugin/escalt.vim) to your config 
 
 #### [MacVim] YouCompleteMe goes well in terminal vim but breaks in MacVim
 
