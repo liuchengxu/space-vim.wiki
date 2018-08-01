@@ -8,7 +8,7 @@
     tic: Can't open -
     ```
 
-    refer to [tic doesn't read from STDIN and segfaults when adding terminfo to support italics in tmux](http://apple.stackexchange.com/questions/249307/tic-doesnt-read-from-stdin-and-segfaults-when-adding-terminfo-to-support-italic/249385)
+    Refer to [tic doesn't read from STDIN and segfaults when adding terminfo to support italics in tmux](http://apple.stackexchange.com/questions/249307/tic-doesnt-read-from-stdin-and-segfaults-when-adding-terminfo-to-support-italic/249385)
 
 - guifont
 
@@ -32,15 +32,21 @@
   autocmd GUIEnter * simalt ~x
   ```
 
-### Layers
-
-#### fzf
-
-If you want to let fzf search hidden files, please see [here](https://github.com/junegunn/fzf/issues/634).
-
 ### General
 
 - [Profiling and Optimizing Vim](https://www.reddit.com/r/vim/comments/7czgrd/profiling_and_optimizing_vim/)
   - [vim-plug, CursorHold and on-demand loading](https://www.reddit.com/r/vim/comments/7datnj/vimplug_cursorhold_and_ondemand_loading/)
 
 - [Is there any way to make :noh run after a couple seconds by itself?](https://www.reddit.com/r/vim/comments/7ox2ty/is_there_any_way_to_make_noh_run_after_a_couple/)
+
+#### fzf
+
+If you want to let fzf search hidden files, please see [here](https://github.com/junegunn/fzf/issues/634).
+
+#### Programming fonts
+
+- [source-code-pro](https://github.com/adobe-fonts/source-code-pro)
+- [Iosevka](https://github.com/be5invis/Iosevka)
+- [FiraCode](https://github.com/tonsky/FiraCode)
+
+Refer to [ProgrammingFonts](https://github.com/ProgrammingFonts/ProgrammingFonts)
