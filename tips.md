@@ -48,5 +48,9 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 - [source-code-pro](https://github.com/adobe-fonts/source-code-pro)
 - [Iosevka](https://github.com/be5invis/Iosevka)
 - [FiraCode](https://github.com/tonsky/FiraCode)
+- [fantasque-sans](https://github.com/belluzj/fantasque-sans)
 
-Refer to [ProgrammingFonts](https://github.com/ProgrammingFonts/ProgrammingFonts)
+Refer to:
+
+- [ProgrammingFonts](https://github.com/ProgrammingFonts/ProgrammingFonts)
+- https://www.reddit.com/r/vim/comments/959nh0/your_favourable_font/

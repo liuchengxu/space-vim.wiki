@@ -1,4 +1,39 @@
-<img width="400px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim/bootstrap.png">
+<!-- <img width="400px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim/bootstrap.png"> -->
+
+### Loading
+
+```
+
+   +--------+                              +--------+
+   |  vim   |                              |  nvim  |
+   +--------+                              +--------+
+      |                                         |
+      |                                         |
+      |       +-------+      +----------+       |
+      +-----> | vimrc |      | init.vim | <-----+
+              +-------+      +----------+
+                  |                |
+                  |                |
+                  +-----+    +-----+
+                        |    |
+                        |    |
+                    +--------------+
+                    | 📝.spacevim  |
+                    +--------------+
+                        |    |
+                        |    |
+                   +--------------+
+                   | packages.vim |
+                   +--------------+
+                        |    |
+                        |    |
+                   +--------------+
+                   |  config.vim  |
+                   +--------------+
+
+```
+
+- The auto generated `~/.spacevim` is the configuration file for space-vim, don't edit any other file in `~/.space-vim`.
 
 A common space-vim user should pay attention to the following points:
 
