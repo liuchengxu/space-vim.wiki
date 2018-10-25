@@ -22,7 +22,7 @@
     <tr>
       <td align="center" valign="middle">
         <a href="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim2.png" target="_blank">
-          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-doc/macvim2.png">
+          <img width="500px" src="https://raw.githubusercontent.com/liuchengxu/img/master/vim-which-key/vim-which-key.png">
         </a>
       </td>
       <td align="center" valign="middle">
