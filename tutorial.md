@@ -2,3 +2,7 @@
 
 [From hjkl
 To a platform for plugins - Bram Moolenaar 2018 VimConf](https://vimconf.org/2018/slides/Vim_From-hjkl-to-a-platform-for-plugins.pdf)
+
+## Reddit
+
+- [A new approach to reactively query user input for plugin authors](https://www.reddit.com/r/vim/comments/abeu10/a_new_approach_to_reactively_query_user_input_for/)
