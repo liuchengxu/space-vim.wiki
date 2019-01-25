@@ -19,12 +19,12 @@
     )
     ```
 
-4. Enter your home directory, Open *Git Bash* by right-clicking and choosing the option `Git Bash Here`.
+4. Enter your home directory, Open **`Git Bash`** by right-clicking and choosing the option **`Git Bash Here`**.
 
     Run the following commands to download space-vim and make a symlink.
 
     ```bash
-    $ git clone https://github.com/liuchengxu/space-vim.git ~/.space-vim
+    $ git clone https://github.com/liuchengxu/space-vim.git ~/.space-vim --depth=1
     $ ln -s ~/.space-vim/init.vim ~/.vimrc
     $ cp ~/.space-vim/init.spacevim ~/.spacevim
     ```
@@ -33,7 +33,7 @@
 
 ### Ycmd
 
-YouCompleteMe is such a huge vim plugin that sometimes you have to compile it manually when the auto-installation fails.
+YouCompleteMe is such a huge vim plugin that sometimes you have to compile it manually when the auto-installation fails. If you are a Linux or macOS user, it's not hard to install YCM given the shipped install script:
 
 - Enter `~/.vim/plugged/YouCompleteMe`.
 - Run `git submodule update --init --recursive`.
