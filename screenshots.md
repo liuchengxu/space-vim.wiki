@@ -1,3 +1,9 @@
+#### [space-vim-theme](https://github.com/liuchengxu/space-vim-theme)
+
+dark                                                                                  | light
+:----:                                                                                | :----:
+![](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-theme/dark.png) | ![](https://raw.githubusercontent.com/liuchengxu/img/master/space-vim-theme/light.png)
+
 #### [space-vim-dark](https://github.com/liuchengxu/space-vim-dark)
 
 <table>
