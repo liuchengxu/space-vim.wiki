@@ -50,6 +50,12 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 - [FiraCode](https://github.com/tonsky/FiraCode)
 - [fantasque-sans](https://github.com/belluzj/fantasque-sans)
 
+#### Nerd fonts
+
+It's neccessary for [vim-devicons](https://github.com/ryanoasis/vim-devicons).
+
+- https://github.com/Homebrew/homebrew-cask-fonts
+
 Refer to:
 
 - [ProgrammingFonts](https://github.com/ProgrammingFonts/ProgrammingFonts)
