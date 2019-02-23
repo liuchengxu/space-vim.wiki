@@ -54,6 +54,17 @@ If you want to let fzf search hidden files, please see [here](https://github.com
 
 It's neccessary for [vim-devicons](https://github.com/ryanoasis/vim-devicons).
 
+```bash
+brew cask install font-dejavusansmono-nerd-font
+brew cask install font-fantasque-sans-mono
+brew cask install font-fira-code
+brew cask install font-firacode-nerd-font
+brew cask install font-firacode-nerd-font-mono
+brew cask install font-iosevka
+brew cask install font-iosevka-nerd-font
+brew cask install font-sourcecodepro-nerd-font
+```
+
 - https://github.com/Homebrew/homebrew-cask-fonts
 
 Refer to:
