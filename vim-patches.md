@@ -1,0 +1,1 @@
+- [patch 8.1.1967: line() only works for the current window](https://github.com/vim/vim/commit/8e0a8e7eb7c177807f44db6b76d8e52314248ab5)
