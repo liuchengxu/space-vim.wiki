@@ -84,7 +84,7 @@ Refer to:
 - [ProgrammingFonts](https://github.com/ProgrammingFonts/ProgrammingFonts)
 - https://www.reddit.com/r/vim/comments/959nh0/your_favourable_font/
 
-### Firejail
+### Firejail configuration (security sandboxing)
 
 [firecfg](https://github.com/netblue30/firejail/blob/master/src/firecfg/firecfg.config) does not by default handle vim, yet firejail includes a vim profile. At present firejail must be explicitly enabled for vim either by a manual symbolic link in `/usr/local/bin` for systemwide use or `~/bin` for user use:
 ```bash
