@@ -1,6 +1,8 @@
 # Firejail configuration (security sandboxing)
 
-[firecfg](https://github.com/netblue30/firejail/blob/master/src/firecfg/firecfg.config) does not by default handle Vim, yet Firejail includes a Vim profile. At present Firejail must be explicitly enabled for vim either by a manual symbolic link in `/usr/local/bin` for systemwide use or `~/bin` for user use:
+[Firejail](https://github.com/netblue30/firejail) is a SUID sandbox program that reduces the risk of security breaches by restricting the running environment of untrusted applications.
+
+At present, [firecfg](https://github.com/netblue30/firejail/blob/master/src/firecfg/firecfg.config), the desktop integration utility for Firejail, does not by default integrate Vim, yet Firejail includes a Vim profile. Thus Firejail must be explicitly enabled for vim either by a manual symbolic link in `/usr/local/bin` or `~/bin`:
 ```bash
 # Systemwide
 $ ln -s /usr/bin/firejail /usr/local/bin/vim
@@ -19,15 +21,17 @@ read-only ${HOME}/.viminfo
 read-only ${HOME}/.vimrc
 ```
 
-We must do a few things to allow vim to function, either disable Vim from writing to those files/folders and/or use some combination of `ignore read-only` and `read-write` in `vim.local`.
+We must do a few things to allow Vim to function with the space-vim additions, do some combination of:
+1. Disable Vim from writing to those files/folders by editing Vim configuration file: `vimrc.local`.
+2. Use some combination of `ignore read-only` and `read-write` in Firejail Vim configuration file: `vim.local`.
 
-In systemwide or user Vim `vimrc.local` (`/etc/vim/vimrc.local` or `~/.vim/vimrc.local`):
+In systemwide or user `vimrc.local` (`/etc/vim/vimrc.local` or `~/.vim/vimrc.local`):
 ```vimrc
 "Disable vim from writing to .viminfo
 set viminfo=
 ```
 
-In systemwide or user Firejail `vim.local` (`/etc/firejail/vim.local` or `~/.config/firejail/vim.local`):
+In systemwide or user `vim.local` (`/etc/firejail/vim.local` or `~/.config/firejail/vim.local`):
 ```
 # This is a minimal set of directories space-vim needs write access to for operation and must be set in this order.
 # info.vim and tags cache folders, and plugin downloads folder (assuming space-vim install is to ~/.vim):
