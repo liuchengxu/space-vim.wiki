@@ -86,7 +86,7 @@ Refer to:
 
 ### Firejail configuration (security sandboxing)
 
-[firecfg](https://github.com/netblue30/firejail/blob/master/src/firecfg/firecfg.config) does not by default handle vim, yet firejail includes a vim profile. At present firejail must be explicitly enabled for vim either by a manual symbolic link in `/usr/local/bin` for systemwide use or `~/bin` for user use:
+[firecfg](https://github.com/netblue30/firejail/blob/master/src/firecfg/firecfg.config) does not by default handle Vim, yet Firejail includes a Vim profile. At present Firejail must be explicitly enabled for vim either by a manual symbolic link in `/usr/local/bin` for systemwide use or `~/bin` for user use:
 ```bash
 # Systemwide
 $ ln -s /usr/bin/firejail /usr/local/bin/vim
@@ -96,7 +96,7 @@ $ ln -s /usr/bin/firejail ~/bin/vim
 $ ln -s /usr/bin/firejail ~/bin/vim.gtk3
 ```
 
-The firejail configuration in `disable-common.vim` included by vim.profile includes the following:
+The Firejail configuration in `disable-common.vim` included by vim.profile includes the following:
 ```
 # Initialization files that allow arbitrary command execution
 read-only ${HOME}/.vim
@@ -104,7 +104,7 @@ read-only ${HOME}/.viminfo
 read-only ${HOME}/.vimrc
 ```
 
-We must do a few things to allow vim to function, either disable vim from writing to those files/folders and/or use some combination of `ignore read-only` and `read-write` in `vim.local`.
+We must do a few things to allow vim to function, either disable Vim from writing to those files/folders and/or use some combination of `ignore read-only` and `read-write` in `vim.local`.
 
 In systemwide or user `vimrc.local` (`/etc/vim/vimrc.local` or `~/.vim/vimrc.local`):
 ```vimrc
@@ -131,8 +131,15 @@ read-only ${HOME}/Documents
 read-only ${HOME}/Downloads
 read-only ${HOME}/.config
 
-# Normally firejail will disallow write access much of ${HOME}. You may allow edits explicitly to where you do your development:
+# Normally Firejail will disallow write access much of ${HOME}.
+# You may allow edits explicitly to where you do your development:
 read-write ${HOME}/dev
+```
+
+Finally, if you wish to use Vim to edit files that are blocked by the sandbox, I suggest a script named `~/bin/vim-unsandboxed` which loads Vim outside of Firejail using the systemwide vimrc configuration (not space-vim or any plugins with possible security vulnerabilities):
+```bash
+#!/usr/bin/env bash
+/usr/bin/vim -u /etc/vim/vimrc $@
 ```
 
 Firejail at present [does not include a profile for Neovim](https://github.com/netblue30/firejail/issues/1139).
