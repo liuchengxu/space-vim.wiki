@@ -39,6 +39,11 @@
 
 - [Is there any way to make :noh run after a couple seconds by itself?](https://www.reddit.com/r/vim/comments/7ox2ty/is_there_any_way_to_make_noh_run_after_a_couple/)
 
+Many plugins are not loaded to the runtime path until a certain condition is met, directed by the `MP` line containing `on` or `on_ft`. e.g. Consider the *AsyncRun* plugin within the *programming* layer, `:help asyncrun` will not load until AsyncRun is first called:
+```vim
+MP 'skywind3000/asyncrun.vim',        { 'on': ['AsyncRun!', 'AsyncRun'] }
+```
+
 #### fzf
 
 If you want to let fzf search hidden files, please see [here](https://github.com/junegunn/fzf/issues/634).
