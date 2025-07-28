@@ -11,8 +11,8 @@ Page                                                                            
 
 ### Articles
 
-- [Use Vim as a Python IDE](http://liuchengxu.org/posts/use-vim-as-a-python-ide/)
-- [Switch from spacemacs to vim painlessly](http://liuchengxu.org/posts/space-vim/)
+- [Use Vim as a Python IDE](http://liuchengxu.org/posts/use-vim-as-a-python-ide/) ([archive](https://web.archive.org/web/20210515043344/http://liuchengxu.org/posts/use-vim-as-a-python-ide/))
+- [Switch from spacemacs to vim painlessly](http://liuchengxu.org/posts/space-vim/) ([archive](https://web.archive.org/web/20201130151317/http://www.liuchengxu.org/posts/space-vim/))
 
 ### Resources
 
